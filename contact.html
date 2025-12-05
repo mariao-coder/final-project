@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Endless Vacation | Contact</title>
+        <meta name="author" content="Endless Vacation">
+        <meta name="description" content="Contact Endless Vacation Resort - Reach out with questions or plan your dream vacation in the Swiss Alps.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- link to stylesheet -->
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    </head>
+
+    <body class="blue-background">
+        <div class="container">
+            <!-- Header Section -->
+            <header>
+                <h1>
+                    <a href="index.html">Endless Vacation</a>
+                </h1>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Accommodations</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+                <img
+                    src="images/swiss-valley.jpg"
+                    alt="A panoramic view of the Swiss valley surrounding Endless Vacation Resort"
+                    class="hero-image center-image"
+                    width="1200"
+                    height="600"
+                >
+            </header>
+
+            <!-- Main Section -->
+            <main class="centered-main">
+                <section class="intro">
+                    <h2>Contact Us</h2>
+                    <p>
+                        Please reach out to us with any questions or concerns. We are happy to help you plan your dream vacation with us!
+                        Required fields are marked with a *
+                    </p>
+                    <img
+                        src="images/swiss-peak.jpg"
+                        alt="Scenic view of the Swiss peak near Endless Vacation Resort"
+                        class="center-image"
+                        width="600"
+                        height="400"
+                    >
+                </section>
+
+                <!-- Contact Form -->
+                <section class="contact-form">
+                    <form action="https://wp.zybooks.com/form-viewer.php" method="POST" target="_blank">
+                        <label for="full-name">Full Name: <span class="required">*</span></label>
+                        <input type="text" id="full-name" name="full-name" required>
+
+                        <label for="email">Email Address: <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="phone">Phone Number: <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" required>
+
+                        <fieldset>
+                            <legend>Preferred Contact Method: <span class="required">*</span></legend>
+                            <input type="radio" id="pref-email" name="contact-method" value="email" checked>
+                            <label for="pref-email">Email</label>
+
+                            <input type="radio" id="pref-phone" name="contact-method" value="phone">
+                            <label for="pref-phone">Phone</label>
+                        </fieldset>
+
+                        <label for="comments">Comments: <span class="required">*</span></label>
+                        <textarea id="comments" name="comments" rows="5" required></textarea>
+
+                        <input type="submit" value="Submit">
+                    </form>
+                </section>
+            </main>
+
+            <!-- Footer Section -->
+            <footer>
+                <p>Copyright ©2023 - Endless Vacation</p>
+                <p>This site is for educational purposes only</p>
+            </footer>
+        </div>
+    </body>
+</html>
